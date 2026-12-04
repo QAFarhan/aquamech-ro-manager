@@ -1,0 +1,211 @@
+/* AQUA MECH RO Plant Manager – admin styles (scoped to .amro) */
+.amro-screen #wpcontent { background: #f0f2f5; }
+.amro { --blue: #0b6fa4; --blue-d: #084f75; --ink: #1d2327; --muted: #50575e; --line: #dcdcde; --soft: #f0f0f1; --red: #b32d2e; --green: #00703c; --warn: #8a6100;
+	color: var(--ink); max-width: 1500px; font-size: 14px; }
+.amro *, .amro *::before, .amro *::after { box-sizing: border-box; }
+.amro [hidden] { display: none !important; }
+.amro h1 { font-size: 24px; font-weight: 700; margin: 0; padding: 0; line-height: 1.3; }
+.amro h2 { font-size: 16px; font-weight: 600; margin: 0 0 12px; }
+.amro h3 { font-size: 14px; margin: 16px 0 6px; }
+.amro a { color: var(--blue); text-decoration: none; }
+.amro a:hover { color: var(--blue-d); }
+.amro-notice { margin: 10px 0 16px !important; }
+
+/* layout */
+.amro-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin: 14px 0 20px; }
+.amro-sub { margin: 4px 0 0; color: var(--muted); }
+.amro-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.amro-row { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 16px; }
+.amro-align-start { align-items: flex-start; }
+.amro-grow1 { flex: 1 1 280px; min-width: 0; }
+.amro-grow2 { flex: 2 1 420px; min-width: 0; }
+.amro-grow3 { flex: 3 1 460px; min-width: 0; }
+.amro-stack { display: flex; flex-direction: column; gap: 16px; }
+.amro-card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.amro-row > .amro-card, .amro-stack > .amro-card { margin-bottom: 0; }
+.amro-narrow { max-width: 760px; }
+.amro-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 12px; }
+.amro-card-head h2 { margin: 0; }
+.amro-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.amro-grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.amro-span2 { grid-column: span 2; }
+.amro-scroll { overflow-x: auto; }
+
+/* kpis */
+.amro-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 16px; }
+.amro-kpi { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; display: flex; flex-direction: column; gap: 6px; }
+.amro-kpi span { color: var(--muted); font-weight: 500; font-size: 13px; }
+.amro-kpi strong { font-size: 24px; font-weight: 700; }
+.amro-kpi em { font-style: normal; font-size: 12px; color: var(--muted); }
+.amro-kpi em.up { color: var(--green); } .amro-kpi em.down { color: var(--red); } .amro-kpi em.warn { color: var(--warn); }
+
+/* text helpers */
+.amro-muted { color: var(--muted); }
+.amro-red { color: var(--red) !important; } .amro-green { color: var(--green) !important; } .amro-warn { color: var(--warn) !important; }
+.amro-small { font-size: 12px; } .amro-center { text-align: center; } .amro-right { text-align: right; }
+.amro-nowrap { white-space: nowrap; }
+.amro-clip { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.amro-empty { color: var(--muted); text-align: center; padding: 18px 0; margin: 0; }
+.amro-label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); }
+.amro-link { font-weight: 600; font-size: 13px; }
+.amro-mt { margin-top: 6px; }
+.amro-bigsum { font-size: 20px; }
+
+/* buttons */
+.amro-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 9px 16px; border-radius: 8px; font-size: 14px; font-weight: 600; border: 1px solid transparent; cursor: pointer; line-height: 1.2; text-decoration: none; }
+.amro .amro-btn-primary { background: var(--blue); color: #fff; }
+.amro .amro-btn-primary:hover { background: var(--blue-d); color: #fff; }
+.amro .amro-btn-secondary { background: #fff; color: var(--ink); border-color: #c3c4c7; font-weight: 500; }
+.amro .amro-btn-secondary:hover { border-color: var(--blue); color: var(--blue); }
+.amro .amro-btn-dark { background: var(--ink); color: #fff; }
+.amro .amro-btn-green { background: var(--green); color: #fff; }
+.amro .amro-btn-danger { background: var(--red); color: #fff; }
+.amro-btn-block { width: 100%; }
+.amro-btn-link, .amro-btnlink { background: none; border: 0; padding: 0; cursor: pointer; font: inherit; color: var(--blue); }
+.amro .amro-del { color: var(--red); }
+.amro-x { background: none; border: 0; font-size: 18px; line-height: 1; color: var(--muted); cursor: pointer; padding: 4px 8px; border-radius: 6px; }
+.amro-x:hover { background: var(--soft); color: var(--red); }
+
+/* forms */
+.amro label { font-size: 12px; font-weight: 600; color: var(--muted); }
+.amro .amro-input { width: 100%; max-width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid #c3c4c7; border-radius: 8px; font-size: 14px; background: #fff; color: var(--ink); box-shadow: none; }
+.amro .amro-input:focus { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); outline: none; }
+.amro textarea.amro-input { min-height: 64px; }
+.amro .amro-grid2 label + .amro-input, .amro-field label + .amro-input, .amro .amro-grid3 label + .amro-input, .amro-filters label + .amro-input { margin-top: 5px; }
+.amro .amro-input-lg { min-height: 46px; font-size: 15px; }
+.amro .amro-input-sm { width: 120px; min-height: 36px; text-align: right; }
+.amro-field { margin-bottom: 12px; }
+.amro-field > label { display: block; }
+.amro-check { display: flex !important; align-items: center; gap: 8px; font-weight: 500 !important; color: var(--ink) !important; margin: 10px 0; }
+.amro-formbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 18px; }
+.amro-wrap { flex-wrap: wrap; }
+.amro-formcard h2 { margin-bottom: 14px; }
+.amro-formcard.amro-grow1 { flex: 1 1 340px; max-width: 460px; }
+@media (max-width: 782px) { .amro-formcard.amro-grow1 { max-width: none; } }
+.amro-filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; padding: 14px 18px; }
+.amro-filters-plain { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.amro-filters-plain .amro-input { width: auto; }
+.amro-filters-plain .amro-grow1 { flex: 1 1 220px; }
+.amro-quick { margin-left: auto; font-size: 13px; }
+.amro-inline-search { margin: 0 0 0 auto; }
+.amro-inline-search .amro-input { width: 240px; }
+.amro-more { margin: 12px 0; }
+.amro-more summary { cursor: pointer; font-weight: 600; color: var(--blue); margin-bottom: 10px; }
+.amro-inline { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 10px; }
+
+/* chips & segmented */
+.amro-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; }
+.amro-chip { padding: 8px 16px; border-radius: 20px; border: 1px solid #c3c4c7; background: #fff; color: var(--ink) !important; font-size: 13px; font-weight: 600; cursor: pointer; }
+.amro-chip.is-on { background: var(--blue); border-color: var(--blue); color: #fff !important; }
+.amro-chips-sm .amro-chip { padding: 5px 12px; font-size: 12px; }
+.amro-seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 6px; }
+.amro-seg button { min-height: 40px; border-radius: 8px; border: 1px solid #c3c4c7; background: #fff; font-weight: 600; cursor: pointer; color: var(--ink); }
+.amro-seg button.is-on { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+/* badges */
+.amro-badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.amro-badge-green { background: #edfaef; color: var(--green); }
+.amro-badge-yellow { background: #fcf9e8; color: var(--warn); }
+.amro-badge-red { background: #fcf0f1; color: var(--red); }
+.amro-badge-blue { background: #e7f3fa; color: var(--blue); }
+.amro-badge-grey { background: var(--soft); color: var(--ink); white-space: normal; }
+
+/* tables & lists */
+.amro-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.amro-table th { text-align: left; color: var(--muted); font-weight: 600; padding: 9px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.amro-table td { padding: 10px 8px; border-bottom: 1px solid var(--soft); vertical-align: middle; }
+.amro-table .num { text-align: right; white-space: nowrap; }
+.amro-table tfoot th { color: var(--ink); border-top: 2px solid var(--line); border-bottom: 0; font-size: 14px; }
+.amro-itemtable td { padding: 6px 8px; }
+.amro-listrow { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; }
+.amro-card > .amro-listrow + .amro-listrow, .amro-sep { border-top: 1px solid var(--soft); }
+.amro-listrow-stack { display: block; border-top: 1px solid var(--soft); padding: 8px 0; }
+.amro-listrow-stack .amro-listrow { padding: 0 0 2px; border: 0; }
+.amro-listrow-stack .amro-muted { font-size: 12px; }
+
+/* dashboard bars */
+.amro-bars { display: flex; align-items: flex-end; gap: 8px; height: 220px; padding-top: 10px; }
+.amro-bar { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; }
+.amro-bar-fill { width: 100%; max-width: 34px; background: var(--blue); border-radius: 4px 4px 0 0; }
+.amro-bar.is-current .amro-bar-fill { background: #38bdf8; }
+.amro-bar-val { font-size: 10px; color: var(--muted); }
+.amro-bar-label { font-size: 11px; color: var(--muted); border-top: 1px solid var(--line); width: 100%; text-align: center; padding-top: 4px; }
+.amro-hbar { margin-bottom: 10px; }
+.amro-hbar .amro-listrow { padding: 0 0 5px; font-size: 13px; }
+.amro-hbar-track { height: 8px; background: var(--soft); border-radius: 4px; }
+.amro-hbar-fill { height: 8px; background: var(--blue); border-radius: 4px; }
+
+/* POS */
+.amro-pos { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; }
+.amro-pos-products { flex: 3 1 420px; min-width: 0; }
+.amro-pos-products > .amro-input { margin-bottom: 14px; }
+.amro-pos-cart { flex: 2 1 340px; min-width: 0; position: sticky; top: 46px; }
+.amro-pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.amro-pcard { text-align: left; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px; min-height: 112px; cursor: pointer; font: inherit; color: var(--ink); }
+.amro-pcard:hover, .amro-pcard:focus { border-color: var(--blue); box-shadow: 0 0 0 1px var(--blue); outline: none; }
+.amro-pcard[disabled] { opacity: .5; cursor: not-allowed; }
+.amro-pcard .cat { font-size: 11px; font-weight: 600; color: var(--blue); text-transform: uppercase; letter-spacing: .04em; }
+.amro-pcard .name { font-weight: 600; }
+.amro-pcard .meta { margin-top: auto; display: flex; justify-content: space-between; font-size: 13px; }
+.amro-pcard .meta b { font-weight: 700; }
+.amro-pcard .low { color: var(--red); }
+.amro-cart { border-top: 1px solid var(--soft); border-bottom: 1px solid var(--soft); margin: 10px 0 12px; max-height: 360px; overflow-y: auto; }
+.amro-cline { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--soft); }
+.amro-cline:last-child { border-bottom: 0; }
+.amro-cline .nm { font-weight: 600; }
+.amro-cline .pr { display: flex; align-items: center; gap: 4px; font-size: 12px; color: var(--muted); margin-top: 3px; }
+.amro-cline .pr input { width: 90px; min-height: 28px; padding: 2px 6px; text-align: right; border: 1px solid #c3c4c7; border-radius: 6px; font-size: 12px; }
+.amro-qty { display: flex; align-items: center; gap: 6px; }
+.amro-qty button { width: 32px; height: 32px; border-radius: 8px; border: 1px solid #c3c4c7; background: #fff; font-size: 16px; cursor: pointer; }
+.amro-qty span { min-width: 22px; text-align: center; font-weight: 600; }
+.amro-cline .lt { min-width: 84px; text-align: right; font-weight: 700; }
+.amro-totals > div { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 4px 0; }
+.amro-totals .amro-grand { font-size: 20px; font-weight: 700; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 6px; }
+.amro-pos-cart .amro-field { margin-top: 12px; }
+#amro-new-customer { margin-top: 8px; }
+
+/* customers */
+.amro-custlist { max-height: 760px; overflow-y: auto; }
+.amro-custrow { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 11px 10px; border-radius: 8px; color: var(--ink) !important; font-weight: 600; font-size: 13px; }
+.amro-custrow strong { display: block; font-size: 14px; }
+.amro-custrow small { display: block; color: var(--muted); font-weight: 400; margin-top: 2px; }
+.amro-custrow:hover { background: #f6f7f7; }
+.amro-custrow.is-on { background: #e7f3fa; }
+.amro-custhead { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px; }
+.amro-custhead p { margin: 4px 0; }
+.amro-h2big { font-size: 20px !important; margin: 0 0 4px !important; }
+.amro-balance { font-size: 26px; font-weight: 700; margin: 2px 0 10px; }
+.amro-payform { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.amro-payform .amro-input { width: 130px; }
+
+/* suppliers */
+.amro-supcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-bottom: 16px; }
+.amro-supcard { margin: 0; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px; }
+.amro-supcard .amro-listrow { align-items: flex-end; padding-top: 10px; }
+.amro-supbal { font-size: 18px; font-weight: 700; }
+.amro-addsup summary { cursor: pointer; font-weight: 700; color: var(--blue); }
+.amro-addsup form { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.amro-inline-sums { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+
+/* settings */
+.amro-logo-row { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.amro-logo-box { width: 76px; height: 76px; border-radius: 12px; border: 2px dashed #c3c4c7; display: flex; align-items: center; justify-content: center; font-size: 11px; color: var(--muted); text-align: center; overflow: hidden; }
+.amro-logo-box img { max-width: 100%; max-height: 100%; }
+.amro section h2 + .amro-logo-row, .amro form h2 { margin-top: 6px; }
+.amro form h2:not(:first-child) { margin-top: 24px; }
+
+@media (max-width: 782px) {
+	.amro-grid2, .amro-grid3 { grid-template-columns: minmax(0, 1fr); }
+	.amro-span2 { grid-column: auto; }
+	.amro-pos-cart { position: static; }
+	.amro-inline-search, .amro-inline-search .amro-input { width: 100%; margin: 0; }
+	.amro-quick { margin-left: 0; }
+}
+
+@media print {
+	#adminmenumain, #wpadminbar, #wpfooter, .amro-noprint, .notice, .amro-filters, .update-nag { display: none !important; }
+	#wpcontent, #wpbody-content { margin: 0 !important; padding: 0 !important; }
+	.amro-screen #wpcontent, body { background: #fff !important; }
+	.amro-card, .amro-kpi { border-color: #999; break-inside: avoid; }
+	.amro-custlist { display: none; }
+}
